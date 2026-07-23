@@ -1,0 +1,16 @@
+{
+  "name": "student-management-system-mern",
+  "version": "1.0.0",
+  "description": "Full-stack MERN Student Management System with Search, Sorting, and Pagination",
+  "main": "server/server.js",
+  "scripts": {
+    "postinstall": "node install-all.js",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "seed": "npm run seed --prefix server"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
